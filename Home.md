@@ -1,4 +1,4 @@
-# **** Agendador de Visitas
+# Agendador de Visitas
 | Requerimientos | Versión |
 |----------|------|
 | JDK | 1.8 o Superior|
