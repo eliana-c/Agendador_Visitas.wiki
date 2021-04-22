@@ -13,5 +13,5 @@
 ### Flujo
 |Autor|Sistema|
 |--------|------------------------|
-|1.Ejecutar la aplicación|   |
-|2.Seleccionar alguno de los dos botones que se muestran en pantalla|3. Mostrar una nueva ventana según el botón elegido por el usuario|
+|1. Ejecutar la aplicación|   |
+|2. Seleccionar alguno de los dos botones que se muestran en pantalla|3. Mostrar una nueva ventana según el botón elegido por el usuario|
