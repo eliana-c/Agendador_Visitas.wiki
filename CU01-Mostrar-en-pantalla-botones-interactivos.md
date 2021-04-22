@@ -8,4 +8,4 @@
 |Requerimiento base|RF_001|
 |Precondiciones|¿Que pasa antes de la ejecucion del caso de uso?|
 |PostCondiciones|Muestra en pantalla la ventana seleccionada segun el boton elegido por el usuario|
-|Mockup| |
+|Mockup|![CU_01](https://user-images.githubusercontent.com/79289654/115762354-feb2f780-a368-11eb-9a41-15865b3a7a6f.png)|
