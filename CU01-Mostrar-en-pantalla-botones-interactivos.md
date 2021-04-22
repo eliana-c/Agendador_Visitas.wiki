@@ -8,3 +8,4 @@
 |Requerimiento base|RF_001|
 |Precondiciones|¿Que pasa antes de la ejecucion del caso de uso?|
 |PostCondiciones|Muestra en pantalla la ventana seleccionada segun el boton elegido por el usuario|
+|Mockup| |
