@@ -3,26 +3,27 @@
 |Campo|Información|
 |--------|------------------------|
 |Actor|Eliana A - 27/04/2021|
-|Nombre|Guardar la visita agendada|
-|Descripción| Persistir la información de los datos del técnico, la descripción del inconveniente técnico, los datos del cliente, el dia y la hora de la visita. Los técnicos serán mostrados previamente en una lista desplegable y serán fijos. Al guardar la visita  se debe mostrar el mensaje de "Visita generada".|
-|Datos entrada|  Descripción del inconveniente, datos del técnico, datos del cliente, día y hora de la visita|
-|Datos salida|N/A|
-|Requerimiento base|RF_002|
-|Precondiciones|Cargar previamente la lista de los técnicos disponibles, los días y horas disponibles para agendar las visitas|
-|PostCondiciones| Tener almacenada previamente una visita|
-|Mockup|![CU2](https://user-images.githubusercontent.com/79289654/116297233-ac0a7e80-a760-11eb-9014-455ac6272d5b.png)|
+|Nombre|Visualizar visitas generadas|
+|Descripción| Visualizar mediante una tabla, las visitas que se han generado, éstas tendrán un identificador de visita el cual será utilizado para eliminar y modificar visitas. Y si el usuario lo desea generar un reporte|
+|Datos entrada|N/A|
+|Datos salida|Identificador de visita|
+|Requerimiento base|RF_003|
+|Precondiciones|Tener visitas generadas previamente para ser modificadas o eliminadas|
+|PostCondiciones| Datos de visita modificados o en su defecto visita eliminada|
+|Mockup|![CU3](https://user-images.githubusercontent.com/79289654/116299860-d14cbc00-a763-11eb-8702-0b1a67c3c7f8.png))|
 
 ### Flujo
 |Autor|Sistema|
 |--------|------------------------|
-|1. Registrar los datos de entrada|   |
-|2. Hacer click en el botón guardar visita|3. Validar que ningún campo este vacío|
-||4. Persistir la información y devolver el mensaje de éxito|
-||5. Mostrar en pantalla el mensaje de visita agendada|
+|1. Seleccionar la visita a eliminar o modificar|   |
+|2. Seleccionar la acción que desea realizar|3. Validar que el Id de visita exista|
+|4. Al seleccionar modificar|4. Persistir la información almacenada y mostrarla en pantalla|
+|5.Modificar los campos necesarios de la visita |6. Persistir la información y almacenarla nuevamente|
+|6.Al seleccionar eliminar|6. Persistir la información y borrarla de la base de datos en la que se encuentra almacenada|
 
 ### Excepciones
 |Paso|Solución|
 |--------|------------------------|
-|3. Los campos no están vacios| 3.1 No se diligenciaron los campos correctamente|
-|| 3.2 Mensaje en pantalla "Todos los campos deben estar llenos"|
-||3.3 Devolver a la pantalla para llenar correctamente los campos|
+|3. El Id de visita debe existir| 3.1 El Id de visita no es correcto|
+|| 3.2 Mensaje en pantalla "Ingresar un Id de visita válido"|
+||3.3 Devolver a la pantalla para llenar correctamente el Id de visita|
