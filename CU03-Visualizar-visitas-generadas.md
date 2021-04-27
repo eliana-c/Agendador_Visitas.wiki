@@ -17,9 +17,11 @@
 |--------|------------------------|
 |1. Seleccionar la visita a eliminar o modificar|   |
 |2. Seleccionar la acción que desea realizar|3. Validar que el Id de visita exista|
-|4. Al seleccionar modificar|4. Persistir la información almacenada y mostrarla en pantalla|
-|5.Modificar los campos necesarios de la visita |6. Persistir la información y almacenarla nuevamente|
-|6.Al seleccionar eliminar|6. Persistir la información y borrarla de la base de datos en la que se encuentra almacenada|
+|4. Al seleccionar modificar|5. volver a la interfaz de agendar visita|
+||6. Persistir la información almacenada y mostrarla en pantalla|
+|7.Modificar los campos necesarios de la visita |8. Persistir la información y almacenarla nuevamente|
+|9.Al seleccionar eliminar|10. Persistir la información y mostrar un mensaje de confirmación "Desea eliminar la visita"|
+|11.Confirmar la acción|12. Eliminar los datos de la visita de la base de datos en donde estaban almacenados|
 
 ### Excepciones
 |Paso|Solución|
