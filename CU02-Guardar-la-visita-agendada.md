@@ -4,7 +4,7 @@
 |--------|------------------------|
 |Actor|Eliana A - 27/04/2021|
 |Nombre|Guardar la visita agendada|
-|Descripción| Persistir la información de los datos del técnico, la descripción del inconveniente técnico, los datos del cliente, el dia y la hora de la visita. Los técnicos serán mostrados previamente en una lista desplegable y serán fijos. Al guardar la visita. Se debe mostrar el mensaje de "Visita generada".|
+|Descripción| Persistir la información de los datos del técnico, la descripción del inconveniente técnico, los datos del cliente, el dia y la hora de la visita. Los técnicos serán mostrados previamente en una lista desplegable y serán fijos. Al guardar la visita  se debe mostrar el mensaje de "Visita generada".|
 |Datos entrada|  Descripción del inconveniente, datos del técnico, datos del cliente día y hora de la visita|
 |Datos salida|N/A|
 |Requerimiento base|RF_002|
