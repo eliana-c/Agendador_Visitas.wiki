@@ -4,24 +4,24 @@
 |--------|------------------------|
 |Actor|Eliana A - 27/04/2021|
 |Nombre|Visualizar visitas generadas|
-|Descripción| Visualizar mediante una tabla, las visitas que se han generado, éstas tendrán un identificador de visita el cual será utilizado para eliminar y modificar visitas. Y si el usuario lo desea generar un reporte|
-|Datos entrada|N/A|
-|Datos salida|Identificador de visita|
-|Requerimiento base|RF_003|
-|Precondiciones|Tener visitas generadas previamente para ser modificadas o eliminadas|
-|PostCondiciones| Datos de visita modificados o en su defecto visita eliminada|
-|Mockup|![CU3](https://user-images.githubusercontent.com/79289654/116299860-d14cbc00-a763-11eb-8702-0b1a67c3c7f8.png))|
+|Descripción| Generar un reporte que contenga la información correspondiente a los datos del técnico, el cliente y la visita generada, opcionalmente puede tener comentarios o novedades de la misma. |
+|Datos entrada|Id de visita al que se le desea generar el reporte|
+|Datos salida|N/A|
+|Requerimiento base|RF_004|
+|Precondiciones|Id visita, se realizo o no la visita y opcionalmente observaciones|
+|PostCondiciones|N/A|
+|Mockup|![CU4](https://user-images.githubusercontent.com/79289654/116302764-335af080-a767-11eb-87cc-e54d02698504.png)|
 
 ### Flujo
 |Autor|Sistema|
 |--------|------------------------|
-|1. Seleccionar la visita a eliminar o modificar|   |
-|2. Seleccionar la acción que desea realizar|3. Validar que el Id de visita exista|
-|4. Al seleccionar modificar|5. volver a la interfaz de agendar visita|
-||6. Persistir la información almacenada y mostrarla en pantalla|
-|7.Modificar los campos necesarios de la visita |8. Persistir la información y almacenarla nuevamente|
-|9.Al seleccionar eliminar|10. Persistir la información y mostrar un mensaje de confirmación "Desea eliminar la visita"|
-|11.Confirmar la acción|12. Eliminar los datos de la visita de la base de datos en donde estaban almacenados|
+|1. Seleccionar la opcion generar reporte|   |
+|2. |3.Digirir a la interfaz para generar el reporte|
+|4. Ingresar el Id de la visita, si se realizo o no la visita y opcionalmente observaciones|5. Persistir la información |
+||6. Mostrar un mensaje de confirmacion en pantalla|
+| |7. Generar y almacenar el reporte en una ruta especifica|
+
+
 
 ### Excepciones
 |Paso|Solución|
