@@ -15,11 +15,11 @@
 ### Flujo
 |Autor|Sistema|
 |--------|------------------------|
-|1. Seleccionar la opcion generar reporte|   |
-|2. |3.Digirir a la interfaz para generar el reporte|
-|4. Ingresar el Id de la visita, si se realizo o no la visita y opcionalmente observaciones|5. Persistir la información |
-||6. Mostrar un mensaje de confirmacion en pantalla|
-| |7. Generar y almacenar el reporte en una ruta especifica|
+|1. Seleccionar la opción generar reporte|   |
+||2.Digirir a la interfaz para generar el reporte|
+|3. Ingresar el Id de la visita, si se realizo o no la visita y opcionalmente observaciones|4. Persistir la información |
+||5. Mostrar un mensaje de confirmación en pantalla|
+| |6. Generar y almacenar el reporte en una ruta especifica|
 
 
 
