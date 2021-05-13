@@ -10,7 +10,7 @@
 |Requerimiento base|RF_002|
 |Precondiciones|Cargar previamente la lista de los técnicos disponibles, los días y horas disponibles para agendar las visitas|
 |PostCondiciones| Visita almacenada en la base de datos|
-|Mockup|Para llegar a esta ventana deberá seleccionar el primer botón del menú principal![CU2](https://user-images.githubusercontent.com/79289654/116297233-ac0a7e80-a760-11eb-9014-455ac6272d5b.png)|
+|Mockup|Para llegar a esta ventana deberá seleccionar el botón agendar visita  del menú principal![CU2](https://user-images.githubusercontent.com/79289654/116297233-ac0a7e80-a760-11eb-9014-455ac6272d5b.png)|
 
 ### Flujo
 |Autor|Sistema|
