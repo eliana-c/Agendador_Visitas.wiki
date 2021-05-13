@@ -4,7 +4,7 @@
 |--------|------------------------|
 |Actor|Eliana A - 27/04/2021|
 |Nombre|Guardar la visita agendada|
-|Descripción| Seleccionar la opción Agendar visita en la vista 1.Para almacenar la información  de la visita es necesario tener los datos del técnico como sus nombres, apellidos e identificación, la descripción del inconveniente técnico, los datos del cliente como sus nombres, apellidos, teléfono, dirección y tipo de vivienda, el dia y la hora de la visita. Los  datos de los técnicos serán mostrados previamente en una lista desplegable y serán fijos. Al guardar la visita  se debe mostrar el mensaje de "Visita generada".|
+|Descripción| Seleccionar la opción Agendar visita en la vista 1. Para almacenar la información  de la visita es necesario tener los datos del técnico como sus nombres, apellidos e identificación, la descripción del inconveniente técnico, los datos del cliente como sus nombres, apellidos, teléfono, dirección y tipo de vivienda, el dia y la hora de la visita. Los  datos de los técnicos serán mostrados previamente en una lista desplegable y serán fijos. Al guardar la visita  se debe mostrar el mensaje de "Visita generada".|
 |Datos entrada|  Descripción del inconveniente, datos del técnico (nombres, apellidos e identificación), datos del cliente ( nombres, apellidos, teléfono, dirección y tipo de vivienda), día y hora de la visita|
 |Datos salida|La visita generada|
 |Requerimiento base|RF_002|
