@@ -4,13 +4,13 @@
 |--------|------------------------|
 |Actor|Eliana A - 27/04/2021|
 |Nombre|Guardar la visita agendada|
-|Descripción| Persistir la información de los datos del técnico, la descripción del inconveniente técnico, los datos del cliente, el dia y la hora de la visita. Los técnicos serán mostrados previamente en una lista desplegable y serán fijos. Al guardar la visita  se debe mostrar el mensaje de "Visita generada".|
-|Datos entrada|  Descripción del inconveniente, datos del técnico, datos del cliente, día y hora de la visita|
-|Datos salida|N/A|
+|Descripción| Seleccionar la opción Agendar visita en la vista 1.Para almacenar la información  de la visita es necesario tener los datos del técnico como sus nombres, apellidos e identificación, la descripción del inconveniente técnico, los datos del cliente como sus nombres, apellidos, teléfono, dirección y tipo de vivienda, el dia y la hora de la visita. Los  datos de los técnicos serán mostrados previamente en una lista desplegable y serán fijos. Al guardar la visita  se debe mostrar el mensaje de "Visita generada".|
+|Datos entrada|  Descripción del inconveniente, datos del técnico (nombres, apellidos e identificación), datos del cliente ( nombres, apellidos, teléfono, dirección y tipo de vivienda), día y hora de la visita|
+|Datos salida|La visita generada|
 |Requerimiento base|RF_002|
 |Precondiciones|Cargar previamente la lista de los técnicos disponibles, los días y horas disponibles para agendar las visitas|
-|PostCondiciones| Tener almacenada previamente una visita|
-|Mockup|![CU2](https://user-images.githubusercontent.com/79289654/116297233-ac0a7e80-a760-11eb-9014-455ac6272d5b.png)|
+|PostCondiciones| Visita almacenada en la base de datos|
+|Mockup|Vista 2 ![CU2](https://user-images.githubusercontent.com/79289654/116297233-ac0a7e80-a760-11eb-9014-455ac6272d5b.png)|
 
 ### Flujo
 |Autor|Sistema|
