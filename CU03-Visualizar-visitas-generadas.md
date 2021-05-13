@@ -10,7 +10,7 @@
 |Requerimiento base|RF_003|
 |Precondiciones|Tener visitas generadas previamente para ser modificadas o eliminadas|
 |PostCondiciones| Datos de visita modificados o en su defecto visita eliminada|
-|Mockup|![CU3](https://user-images.githubusercontent.com/79289654/116299860-d14cbc00-a763-11eb-8702-0b1a67c3c7f8.png))|
+|Mockup|Para llegar a esta ventana deberá seleccionar el botón Visualizar visitas del menú principal![CU3](https://user-images.githubusercontent.com/79289654/116299860-d14cbc00-a763-11eb-8702-0b1a67c3c7f8.png))|
 
 ### Flujo
 |Autor|Sistema|
