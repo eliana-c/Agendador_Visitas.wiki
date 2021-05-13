@@ -4,24 +4,20 @@
 |--------|------------------------|
 |Actor|Eliana A - 27/04/2021|
 |Nombre|Generar reporte de las visitas generadas|
-|Descripción| Generar un reporte que contenga la información correspondiente a los datos del técnico, el cliente y la visita generada, opcionalmente puede tener comentarios o novedades de la misma. |
-|Datos entrada|Id de visita al que se le desea generar el reporte|
-|Datos salida|N/A|
+|Descripción| Seleccionar la opción Generar reporte en la vista 3. Generar un reporte que contenga la información correspondiente a los datos del técnico como sus nombres, apellidos e identificación, datos del cliente como sus nombres, apellidos, teléfono, dirección y tipo de vivienda y datos de la visita generada como el identificador de la visita, el inconveniente el y día y la hora y si la visita fue realizada o no, opcionalmente puede tener comentarios o novedades de la misma. |
+|Datos entrada|Datos del técnico, datos del cliente y datos de la visita|
+|Datos salida|Reporte generado|
 |Requerimiento base|RF_004|
-|Precondiciones|Id visita, se realizo o no la visita y opcionalmente observaciones|
+|Precondiciones|Tener una visita agendada previamente para realizar el respectivo reporte|
 |PostCondiciones|N/A|
-|Mockup|![CU4](https://user-images.githubusercontent.com/79289654/116302764-335af080-a767-11eb-87cc-e54d02698504.png)|
+|Mockup|Para llegar a esta ventana deberá seleccionar el botón generar reporte del menú 3![CU4](https://user-images.githubusercontent.com/79289654/116302764-335af080-a767-11eb-87cc-e54d02698504.png) ![mockap2 png ](https://user-images.githubusercontent.com/79289654/118173010-acf30f80-b3f2-11eb-936f-9564d6d57b9c.png)
+|
 
 ### Flujo
 |Autor|Sistema|
 |--------|------------------------|
-|1. Seleccionar la opción generar reporte|   |
-||2.Digirir a la interfaz para generar el reporte|
-|3. Ingresar el Id de la visita, si se realizo o no la visita y opcionalmente observaciones|4. Persistir la información |
-||5. Mostrar un mensaje de confirmación en pantalla|
-| |6. Generar y almacenar el reporte en una ruta especifica|
-
-
+|1. Digitar el Id de la visita, seleccionar si fue realizada o no y sus respectivos comentarios|   |
+|2. Seleccionar el botón de generar reporte|3. Mostrar en pantalla la información relacionada al reporte generado de la visita|
 
 ### Excepciones
 |Paso|Solución|
