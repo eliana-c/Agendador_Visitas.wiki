@@ -6,4 +6,4 @@ _Aplicación java que permite creación, modificación y eliminación de visitas
 | JDK | 1.8 o Superior|
 | Base de datos | SqLite|
 
-Desarrolladora: Eliana J. Acosta Lozano
+_Desarrolladora: Eliana J. Acosta Lozano_
