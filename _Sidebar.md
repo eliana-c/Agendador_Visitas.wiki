@@ -3,3 +3,5 @@
 -
 *[Listado de Casos de Uso](Casos-de-Uso)
 -
+*[Diagrama Casos de Uso](Diagrama-Casos-de-Uso)
+-
