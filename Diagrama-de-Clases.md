@@ -1,1 +1,1 @@
-/Agendador_Visitas/wiki/Diagrama-Casos-de-Uso
+![Diagrama de clases](https://user-images.githubusercontent.com/79289654/119059860-c407a380-b996-11eb-91c5-7d0996f0cb77.jpg)
