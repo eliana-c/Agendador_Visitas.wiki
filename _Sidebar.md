@@ -5,5 +5,5 @@
 -
 *[Diagrama Casos de Uso](Diagrama-Casos-de-Uso)
 -
-*[Diagrama de Conceptos](Diagrama-de-Clases)
+*[Diagrama de Conceptos](Diagrama-de-Conceptos)
 -
