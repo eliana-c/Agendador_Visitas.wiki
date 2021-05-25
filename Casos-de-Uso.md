@@ -4,6 +4,6 @@
 |[CU01](CU01-Guardar-la-visita-agendada)|Guardar la visita agendada|Alta|
 |[CU02](CU02-Visualizar-visitas-generadas)|Visualizar visitas agendadas|Alta|
 |[CU03](CU03-Generar-reporte)|Generar reporte|Media|
-|[CU04](CCU04-Obtener-estadísticas)|Obtener estadísticas|Baja|
+|[CU04](CU04-Obtener-estadísticas)|Obtener estadísticas|Baja|
 
 
