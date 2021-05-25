@@ -6,7 +6,7 @@
 |Nombre|Obtener estadísticas de las visitas agendadas|
 |Descripción|Obtener estadísticas de las visitas agendadas, en el se debe mostrar que porcentaje se ha marcado como realizado y que porcentaje como no realizado|
 |Datos entrada|Visitas realizadas y visitas no realizadas|
-|Datos salida|N/A|
+|Datos salida|Las estadísticas de las visitas realizadas|
 |Requerimiento base|RF_005|
 |Precondiciones|Cargar las visitas que se han realizado y las que no|
 |PostCondiciones|N/A|
