@@ -4,7 +4,7 @@
 |--------|------------------------|
 |Actor|Eliana A - 27/04/2021|
 |Nombre|Visualizar visitas generadas|
-|Descripción| Seleccionar la opción Visualizar Visitas en la vista 1. Visualizar mediante una tabla, las visitas que se han generado, éstas tendrán un identificador de visita el cual será utilizado para eliminar y modificar visitas. La tabla muestra los datos de Id visita, inconveniente, Id Técnico (Contiene su identificación, nombres y apellidos), día, hora, cliente(contiene sus nombres y apellidos), teléfono, dirección y vivienda. Y permite generar un reporte si el usuario lo desea|
+|Descripción| Seleccionar la opción Visualizar Visitas en la vista 1. Visualizar mediante una tabla, las visitas que se han generado, éstas tendrán un identificador de visita el cual será utilizado para eliminar y modificar visitas. Se debe poder filtrar de manera general, por dia, hora, cliente, o técnico asignado. La tabla muestra los datos de Id visita, inconveniente, Id Técnico (Contiene su identificación, nombres y apellidos), día, hora, cliente(contiene sus nombres y apellidos), teléfono, dirección y vivienda. Y permite generar un reporte si el usuario lo desea|
 |Datos entrada|Datos persistentes en la tabla citas de la base de datos|
 |Datos salida|N/A|
 |Requerimiento base|RF_003|
