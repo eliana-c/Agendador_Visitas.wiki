@@ -1,4 +1,4 @@
-## Login Usuario
+## Obtener estadísticas 
 ### Identificación 
 |Campo|Información|
 |--------|------------------------|
@@ -10,8 +10,7 @@
 |Requerimiento base|RF_005|
 |Precondiciones|Cargar las visitas que se han realizado y las que no|
 |PostCondiciones|N/A|
-|Mockup|![CU5](![CU05](https://user-images.githubusercontent.com/79289654/138201886-a95022a2-a6ae-4c4f-856d-ec2df00f3e74.png)
-)|
+|Mockup|![CU05](https://user-images.githubusercontent.com/79289654/138201886-a95022a2-a6ae-4c4f-856d-ec2df00f3e74.png)|
 
 ### Flujo
 |Autor|Sistema|
