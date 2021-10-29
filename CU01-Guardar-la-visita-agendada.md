@@ -1,15 +1,15 @@
-## Guardar la visita agendada
+## Crud Visitas
 ### Identificación 
 |Campo|Información|
 |--------|------------------------|
 |Actor|Eliana A - 27/04/2021|
 |Nombre|Guardar la visita agendada|
-|Descripción| Seleccionar la opción Agendar visita en la vista 1. Para almacenar la información  de la visita es necesario tener los datos del técnico como sus nombres, apellidos e identificación, la descripción del inconveniente técnico, los datos del cliente como sus nombres, apellidos, teléfono, dirección y tipo de vivienda, el dia y la hora de la visita. Los  datos de los técnicos serán mostrados previamente en una lista desplegable y serán fijos. Al guardar la visita  se debe mostrar el mensaje de "Visita generada".|
-|Datos entrada|  Descripción del inconveniente, datos del técnico (nombres, apellidos e identificación), datos del cliente ( nombres, apellidos, teléfono, dirección y tipo de vivienda), día y hora de la visita|
-|Datos salida|La visita generada|
+|Descripción| Seleccionar la opción Agendar visita en la vista 1. Para almacenar la información  de la visita es necesario tener los datos del técnico como sus nombres, apellidos e identificación, la descripción del inconveniente técnico, los datos del cliente como sus nombres, apellidos, teléfono, dirección y tipo de vivienda, el dia y la hora de la visita. Los  datos de los técnicos serán mostrados previamente en una lista desplegable y serán fijos. Al guardar la visita  se debe mostrar el mensaje de "Visita generada", al modificarla se debe mostrar el mensaje de "Visita Modificada" o al ser eliminada se debe mostrar el mensaje de "Visita Eliminada"|
+|Datos entrada|  Descripción del inconveniente, datos del técnico (nombres, apellidos e identificación), datos del cliente ( nombres, apellidos, teléfono, dirección y tipo de vivienda), día y hora de la visita, id de la visita en caso de que exista|
+|Datos salida|La visita generada, modificada o eliminada|
 |Requerimiento base|RF_002|
 |Precondiciones|Cargar previamente la lista de los técnicos disponibles, los días y horas disponibles para agendar las visitas|
-|PostCondiciones| Visita almacenada en la base de datos|
+|PostCondiciones| Visita almacenada, modificada o eliminada de la base de datos|
 |Mockup|Para llegar a esta ventana deberá seleccionar el botón agendar visita  del menú principal![CU2](https://user-images.githubusercontent.com/79289654/116297233-ac0a7e80-a760-11eb-9014-455ac6272d5b.png)|
 
 ### Flujo
