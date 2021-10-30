@@ -3,7 +3,7 @@
 |Campo|Información|
 |--------|------------------------|
 |Actor|Eliana A - 27/04/2021|
-|Nombre|Guardar la visita agendada|
+|Nombre|Crear, Modificar y Eliminar Visitas|
 |Descripción| Seleccionar la opción Agendar visita en la vista 1. Para almacenar la información  de la visita es necesario tener los datos del técnico como sus nombres, apellidos e identificación, la descripción del inconveniente técnico, los datos del cliente como sus nombres, apellidos, teléfono, dirección y tipo de vivienda, el dia y la hora de la visita. Los  datos de los técnicos serán mostrados previamente en una lista desplegable y serán fijos. Al guardar la visita  se debe mostrar el mensaje de "Visita generada", al modificarla se debe mostrar el mensaje de "Visita Modificada" o al ser eliminada se debe mostrar el mensaje de "Visita Eliminada"|
 |Datos entrada|  Descripción del inconveniente, datos del técnico (nombres, apellidos e identificación), datos del cliente ( nombres, apellidos, teléfono, dirección y tipo de vivienda), día y hora de la visita, id de la visita en caso de que exista|
 |Datos salida|La visita generada, modificada o eliminada|
